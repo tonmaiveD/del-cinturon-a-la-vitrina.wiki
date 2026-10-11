@@ -1,0 +1,7 @@
+Del cinturón a la vitrina es una web que cuenta en tres dimensiones el último viaje de un meteorito antes de llegar a una colección. Parte de la zona del cinturón de asteroides de la que probablemente escapó, sigue su órbita alrededor del Sol durante el último año y termina con su entrada en la atmósfera terrestre. Está publicada en [tonmaived.github.io/del-cinturon-a-la-vitrina](https://tonmaived.github.io/del-cinturon-a-la-vitrina/).
+
+El proyecto nació como apoyo para una tienda de meteoritos y se rige por una condición que pesa sobre todo lo demás. Cada cifra que aparece en pantalla tiene que poder rastrearse hasta su fuente, y cuando una medición tiene margen de error la web lo enseña en vez de esconderlo. Por eso las órbitas se dibujan como nubes de trayectorias posibles y no como una línea limpia, y cada vez que algo se ve más grande de lo que es para que se distinga, la escena lo advierte.
+
+Hoy reúne 25 caídas famosas cuya órbita se reconstruyó con cámaras, videos o, en un caso, con telescopio antes del impacto, entre ellas Chelyabinsk, Příbram, Tagish Lake y Almahata Sitta. A eso se suman más de mil bólidos registrados por sensores del gobierno de Estados Unidos, que la NASA publica y que la web incorpora cada día.
+
+Esta wiki explica cómo se usa la web, de dónde sale cada dato, qué método se sigue y hasta dónde llega, con qué licencias se puede reutilizar el material y cómo está construido el proyecto por dentro. El índice está en la columna lateral.
