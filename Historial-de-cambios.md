@@ -1,3 +1,7 @@
+## 12 de octubre de 2026
+
+Las órbitas de los bólidos se recalcularon con un método más fiel a su fuente. Los márgenes de error se aplican ahora al radiante geocéntrico y a la velocidad, que es donde el estudio de referencia los midió, y una prueba con sus eventos de referencia mostró que los rangos que ofrece la web cubren la órbita real en una proporción cercana a la esperada. La descarga diaria revisa la respuesta de la NASA con un contrato estricto antes de aceptarla, las órbitas se recalculan solas si cambia el método, y la vista del sistema solar incorpora una leyenda que explica cada capa y aclara que la densidad de una nube no es una probabilidad.
+
 ## 11 de octubre de 2026
 
 El recorrido animado ya no dura siempre lo mismo. Se puede elegir entre una versión corta, la normal y dos más largas, y el antiguo selector de velocidad pasó a llamarse Velocidad al reproducir, que es lo único que siempre controló. La publicación automática se volvió más estricta. Ahora se prueba exactamente lo que se publica, la tarea diaria de bólidos pasa todas las pruebas antes de guardar nada y las dependencias reciben propuestas de actualización cada semana.
