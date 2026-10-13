@@ -10,6 +10,8 @@ La ficha de Chelyabinsk se completó con el material suplementario del artículo
 
 Más tarde, una cuarta revisión llevó a dibujar todo el recorrido de Chelyabinsk a partir de la misma publicación. La estela parte de la dirección y la velocidad con que el asteroide entró en la atmósfera, como hicieron sus autores, y la nube sortea su órbita publicada y conserva solo las órbitas que pasan junto a la Tierra. Así reproduce los márgenes que cita la ficha. La línea central usa todas las cifras que dan en su material suplementario. Los informes indican ahora con qué versión del código y de las efemérides se generaron.
 
+Una quinta revisión ajustó el criterio de esa nube. Antes bastaba con que la órbita pasara a menos de 15 000 kilómetros de la Tierra, y casi un tercio de las órbitas conservadas no habría llegado a chocar. Ahora solo quedan las que la gravedad terrestre habría hecho caer. Con eso la ficha de Chelyabinsk quedó aprobada y ya se publica en la web.
+
 ## 11 de octubre de 2026
 
 El recorrido animado ya no dura siempre lo mismo. Se puede elegir entre una versión corta, la normal y dos más largas, y el antiguo selector de velocidad pasó a llamarse Velocidad al reproducir, que es lo único que siempre controló. La publicación automática se volvió más estricta. Ahora se prueba exactamente lo que se publica, la tarea diaria de bólidos pasa todas las pruebas antes de guardar nada y las dependencias reciben propuestas de actualización cada semana.
