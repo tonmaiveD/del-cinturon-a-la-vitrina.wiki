@@ -1,3 +1,7 @@
+## 13 de octubre de 2026
+
+El panel y el marcador de Chelyabinsk señalan ahora el punto donde el asteroide entró en la atmósfera según Popova y colaboradores, el mismo del que parte la estela, en lugar de la posición de Granvik y Brown, unos seis kilómetros al oeste. La publicación automática quedó atada a una versión fija de Ubuntu, para que el cambio que GitHub hará el 19 de octubre no llegue sin haberlo probado.
+
 ## 12 de octubre de 2026
 
 Las órbitas de los bólidos se recalcularon con un método más fiel a su fuente. Los márgenes de error se aplican ahora al radiante geocéntrico y a la velocidad, que es donde el estudio de referencia los midió, y una prueba con sus eventos de referencia mostró que los rangos que ofrece la web cubren la órbita real en una proporción cercana a la esperada. La descarga diaria revisa la respuesta de la NASA con un contrato estricto antes de aceptarla, las órbitas se recalculan solas si cambia el método, y la vista del sistema solar incorpora una leyenda que explica cada capa y aclara que la densidad de una nube no es una probabilidad.
