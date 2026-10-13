@@ -8,6 +8,8 @@ Tras una segunda revisión de la ficha, las nubes de órbitas de todas las caíd
 
 La ficha de Chelyabinsk se completó con el material suplementario del artículo de Popova y colaboradores. Ya no da a entender que los sensores registraran el segundo destello de los fragmentos, porque nadie lo ha establecido, y el informe de validación compara cada episodio del bólido con lo que publicó el CNEOS. Las probabilidades de procedencia incluyen ahora las cinco regiones del modelo, y la comparación con los datos del CNEOS aclara que se apoya en los errores típicos que midieron Peña-Asensio y colaboradores.
 
+Más tarde, una cuarta revisión llevó a dibujar todo el recorrido de Chelyabinsk a partir de la misma publicación. La estela parte de la dirección y la velocidad con que el asteroide entró en la atmósfera, como hicieron sus autores, y la nube sortea su órbita publicada y conserva solo las órbitas que pasan junto a la Tierra. Así reproduce los márgenes que cita la ficha. La línea central usa todas las cifras que dan en su material suplementario. Los informes indican ahora con qué versión del código y de las efemérides se generaron.
+
 ## 11 de octubre de 2026
 
 El recorrido animado ya no dura siempre lo mismo. Se puede elegir entre una versión corta, la normal y dos más largas, y el antiguo selector de velocidad pasó a llamarse Velocidad al reproducir, que es lo único que siempre controló. La publicación automática se volvió más estricta. Ahora se prueba exactamente lo que se publica, la tarea diaria de bólidos pasa todas las pruebas antes de guardar nada y las dependencias reciben propuestas de actualización cada semana.
