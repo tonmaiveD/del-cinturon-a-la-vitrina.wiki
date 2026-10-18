@@ -2,7 +2,7 @@
 
 Se preparó la base de la colección de ejemplares, todavía sin cambios visibles en la web. Cada pieza queda separada del meteorito al que pertenece, con su propia masa y sus fotos, y lo privado nunca entra en el repositorio ni en lo publicado. Las cifras y las fechas pasaron a escribirse según el idioma de la interfaz, como paso previo a la versión en inglés.
 
-El mismo día la huella de las órbitas de los bólidos pasó a cubrir exactamente el código que las calcula. Las 260 órbitas se recalcularon y salieron idénticas a las anteriores.
+El mismo día la huella de las órbitas de los bólidos pasó a cubrir exactamente el código que las calcula. Las 260 órbitas se recalcularon y salieron idénticas a las anteriores. Por último, el módulo principal de la escena se dividió en partes más pequeñas, sin cambios en lo que se ve.
 
 ## 13 de octubre de 2026
 
