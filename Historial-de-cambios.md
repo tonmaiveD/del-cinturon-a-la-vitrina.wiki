@@ -2,6 +2,8 @@
 
 Se preparó la base de la colección de ejemplares, todavía sin cambios visibles en la web. Cada pieza queda separada del meteorito al que pertenece, con su propia masa y sus fotos, y lo privado nunca entra en el repositorio ni en lo publicado. Las cifras y las fechas pasaron a escribirse según el idioma de la interfaz, como paso previo a la versión en inglés.
 
+El mismo día la huella de las órbitas de los bólidos pasó a cubrir exactamente el código que las calcula. Las 260 órbitas se recalcularon y salieron idénticas a las anteriores.
+
 ## 13 de octubre de 2026
 
 El panel y el marcador de Chelyabinsk señalan ahora el punto donde el asteroide entró en la atmósfera según Popova y colaboradores, el mismo del que parte la estela, en lugar de la posición de Granvik y Brown, unos seis kilómetros al oeste. La publicación automática quedó atada a una versión fija de Ubuntu, para que el cambio que GitHub hará el 19 de octubre no llegue sin haberlo probado.
