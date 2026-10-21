@@ -2,6 +2,8 @@
 
 El globo se muestra ahora siempre de día, como pidió la tienda, con un aviso de que esa luz no es la del Sol en ese momento y un interruptor para volver a la luz real. Los colores de la marca quedaron reunidos en un solo lugar para adaptar la web a la tienda. De paso se corrigieron dos detalles. El marcador final de las caídas que no son Chelyabinsk ya no se atribuye al CNEOS, y la leyenda de la vista solar muestra la estela con el mismo color con que se dibuja. Ese mismo día se publicó la versión en inglés, revisada a mano, con un selector de idioma y la ficha de Chelyabinsk traducida. Las citas de otros autores conservan sus palabras originales en inglés en lugar de una traducción de la versión española.
 
+Por último, la escena dejó de dibujarse sin descanso. Ahora solo se redibuja cuando algo cambia y se detiene con la pestaña oculta, y un modo económico, manual o automático en equipos lentos, reduce la resolución y quita el halo de brillo sin tocar los datos. El paso al modo de bólidos también se volvió más rápido.
+
 ## 17 de octubre de 2026
 
 Se preparó la base de la colección de ejemplares, todavía sin cambios visibles en la web. Cada pieza queda separada del meteorito al que pertenece, con su propia masa y sus fotos, y lo privado nunca entra en el repositorio ni en lo publicado. Las cifras y las fechas pasaron a escribirse según el idioma de la interfaz, como paso previo a la versión en inglés.

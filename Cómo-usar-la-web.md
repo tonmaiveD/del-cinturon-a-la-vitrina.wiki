@@ -4,7 +4,7 @@ En la vista de la Tierra el globo se muestra siempre de día, con una luz de pre
 
 El botón Ver el recorrido reproduce el último año del meteoroide en una animación que se aleja de la Tierra, recorre la órbita y vuelve para mostrar la llegada. Dura unos veinte segundos, aunque se puede elegir una versión corta o una más pausada en Duración del recorrido. Para moverse con calma conviene usar la línea de tiempo, que permite retroceder hasta un año antes del evento, avanzar a la velocidad elegida en Velocidad al reproducir o saltar directamente al instante final. Ese instante es el pico de brillo del bólido cuando la fuente lo publica, y si no, un punto de referencia a cien kilómetros de altura que la web marca como convencional. En ningún caso se dibuja el tramo oscuro de los fragmentos hasta el suelo.
 
-El interruptor Escala visual agranda los marcadores y el brillo de la atmósfera para que se distingan, y mientras está activo la escena lo indica. Al apagarlo todo vuelve a su tamaño real.
+El interruptor Escala visual agranda los marcadores y el brillo de la atmósfera para que se distingan, y mientras está activo la escena lo indica. Al apagarlo todo vuelve a su tamaño real. El interruptor Modo económico baja la resolución y quita el halo de brillo para gastar menos batería, sin cambiar ningún dato. Se enciende solo si la escena va lenta en el dispositivo, y la elección manual queda guardada en el navegador.
 
 La cámara se gira arrastrando sobre la escena y se acerca con la rueda del ratón o pellizcando la pantalla. Quien prefiera no arrastrar tiene los botones de Cámara, y con el teclado basta llevar el foco a la escena con la tecla Tab.
 
