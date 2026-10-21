@@ -1,6 +1,6 @@
 ## 21 de octubre de 2026
 
-El globo se muestra ahora siempre de día, como pidió la tienda, con un aviso de que esa luz no es la del Sol en ese momento y un interruptor para volver a la luz real. Los colores de la marca quedaron reunidos en un solo lugar para adaptar la web a la tienda. De paso se corrigieron dos detalles. El marcador final de las caídas que no son Chelyabinsk ya no se atribuye al CNEOS, y la leyenda de la vista solar muestra la estela con el mismo color con que se dibuja. También quedó lista la base para la versión en inglés, que aparecerá cuando su traducción esté revisada.
+El globo se muestra ahora siempre de día, como pidió la tienda, con un aviso de que esa luz no es la del Sol en ese momento y un interruptor para volver a la luz real. Los colores de la marca quedaron reunidos en un solo lugar para adaptar la web a la tienda. De paso se corrigieron dos detalles. El marcador final de las caídas que no son Chelyabinsk ya no se atribuye al CNEOS, y la leyenda de la vista solar muestra la estela con el mismo color con que se dibuja. Ese mismo día se publicó la versión en inglés, revisada a mano, con un selector de idioma y la ficha de Chelyabinsk traducida. Las citas de otros autores conservan sus palabras originales en inglés en lugar de una traducción de la versión española.
 
 ## 17 de octubre de 2026
 
