@@ -6,7 +6,7 @@ Los datos que se editan a mano viven en `data/`, cada meteorito en su propio arc
 
 La colección de ejemplares, que todavía no se muestra en la web, distingue el meteorito de la pieza concreta. El meteorito guarda lo científico, que comparten todos sus ejemplares, y el ejemplar guarda su código, la masa de esa muestra, sus fotos y su historia, sin copiar nunca los datos del meteorito. Si el meteorito tiene órbita publicada, el ejemplar lleva a su recorrido; si no, solo muestra la procedencia que corresponde a su clase, sin inventar una órbita. Lo privado, como costos, proveedores, notas y fotos originales, vive en una carpeta que git ignora, porque el repositorio es público. Antes de cada publicación el build comprueba que nada de esa carpeta ni ningún ejemplar sin aprobar haya llegado a los archivos publicados, y las fotos se vuelven a codificar sin datos de cámara ni de ubicación.
 
-Las pruebas unitarias usan Vitest y cubren el núcleo orbital, los esquemas y el control de trazabilidad. Las pruebas de extremo a extremo usan Playwright en un navegador de escritorio y en un móvil emulado, e incluyen revisiones automáticas de accesibilidad con axe.
+Las pruebas unitarias usan Vitest y cubren el núcleo orbital, los esquemas y el control de trazabilidad. Las pruebas de extremo a extremo usan Playwright en un navegador de escritorio y en un móvil emulado, e incluyen revisiones automáticas de accesibilidad con axe. Una prueba aparte mide la carga en una conexión 4G lenta, repetida tres veces para tomar la mediana, desde que aparece el texto hasta que la escena responde, y el build falla si lo que descarga el visitante crece más de lo previsto.
 
 Para trabajar en local hace falta Node 24.
 
