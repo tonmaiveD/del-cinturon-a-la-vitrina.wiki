@@ -4,6 +4,8 @@ El globo se muestra ahora siempre de día, como pidió la tienda, con un aviso d
 
 Por último, la escena dejó de dibujarse sin descanso. Ahora solo se redibuja cuando algo cambia y se detiene con la pestaña oculta, y un modo económico, manual o automático en equipos lentos, reduce la resolución y quita el halo de brillo sin tocar los datos. El paso al modo de bólidos también se volvió más rápido.
 
+
+Además, la web distingue la última consulta al CNEOS del último cambio en sus datos, una tarea diaria vigila que la web responda y que las consultas sigan llegando, y el diálogo de fuentes muestra la versión publicada con un enlace para informar de errores.
 ## 17 de octubre de 2026
 
 Se preparó la base de la colección de ejemplares, todavía sin cambios visibles en la web. Cada pieza queda separada del meteorito al que pertenece, con su propia masa y sus fotos, y lo privado nunca entra en el repositorio ni en lo publicado. Las cifras y las fechas pasaron a escribirse según el idioma de la interfaz, como paso previo a la versión en inglés.
