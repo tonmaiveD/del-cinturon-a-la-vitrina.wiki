@@ -1,3 +1,7 @@
+## 21 de octubre de 2026
+
+El globo se muestra ahora siempre de día, como pidió la tienda, con un aviso de que esa luz no es la del Sol en ese momento y un interruptor para volver a la luz real. Los colores de la marca quedaron reunidos en un solo lugar para adaptar la web a la tienda. De paso se corrigieron dos detalles. El marcador final de las caídas que no son Chelyabinsk ya no se atribuye al CNEOS, y la leyenda de la vista solar muestra la estela con el mismo color con que se dibuja.
+
 ## 17 de octubre de 2026
 
 Se preparó la base de la colección de ejemplares, todavía sin cambios visibles en la web. Cada pieza queda separada del meteorito al que pertenece, con su propia masa y sus fotos, y lo privado nunca entra en el repositorio ni en lo publicado. Las cifras y las fechas pasaron a escribirse según el idioma de la interfaz, como paso previo a la versión en inglés.
