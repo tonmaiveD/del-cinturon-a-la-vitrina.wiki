@@ -6,6 +6,8 @@ Por último, la escena dejó de dibujarse sin descanso. Ahora solo se redibuja c
 
 
 Además, la web distingue la última consulta al CNEOS del último cambio en sus datos, una tarea diaria vigila que la web responda y que las consultas sigan llegando, y el diálogo de fuentes muestra la versión publicada con un enlace para informar de errores.
+
+También se añadió una política de seguridad que solo admite contenido del propio sitio, y la ficha de Chelyabinsk se puede imprimir, guardar en PDF o descargar con sus datos y la forma de citarla.
 ## 17 de octubre de 2026
 
 Se preparó la base de la colección de ejemplares, todavía sin cambios visibles en la web. Cada pieza queda separada del meteorito al que pertenece, con su propia masa y sus fotos, y lo privado nunca entra en el repositorio ni en lo publicado. Las cifras y las fechas pasaron a escribirse según el idioma de la interfaz, como paso previo a la versión en inglés.
